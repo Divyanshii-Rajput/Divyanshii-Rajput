@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Divyanshi 👋  <br><br>💻 Developer passionate about building scalable and impactful applications  <br>🌐 Skilled in: HTML, CSS, JavaScript, React  <br>🤖 Exploring: Machine Learning & Deep Learning  <br>☁️ Cloud: AWS & Azure  <br><br>🚀 I enjoy turning ideas into real-world projects and continuously learning new technologies.  <br>🎯 Currently focused on improving my full-stack and AI development skills  <br><br>✨ Always building. Always learning.
+Hi, I'm Divyanshi 👋  <br><br>💻 Developer passionate about building scalable and impactful applications  <br>🌐 Skilled in: HTML, CSS, JavaScript, React, C++, Java  <br>🤖 Exploring: Machine Learning & Deep Learning  <br>☁️ Cloud: AWS & Azure  <br><br>🚀 I enjoy turning ideas into real-world projects and continuously learning new technologies.  <br>🎯 Currently focused on improving my full-stack and AI development skills  <br><br>✨ Always building. Always learning.
 
 
 ## 🌐 Socials:
